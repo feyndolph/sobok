@@ -6,6 +6,7 @@
 |---|---|---|
 | **소복 눈** | 화면에 눈이 내리고 윈도우 위에 쌓여요. 눈사람을 만들고, 움직이는 배경화면도 깔 수 있어요. | [1.2 받기](https://github.com/feyndolph/sobok/releases/download/snow-1.2/Sobok-Snow-1.2.dmg) |
 | **소복 단축키** | 자주 쓰는 단축키를 바탕화면에 붙여 두는 위젯이에요. 캐릭터와 사진으로 꾸밀 수 있어요. | [1.1 받기](https://github.com/feyndolph/sobok/releases/download/shortcuts-1.1/Sobok-Shortcuts-1.1.dmg) |
+| **소복 clock** | 유리 느낌의 큰 시계예요. 타이머, 뽀모도로, 달력, 할 일, 디데이를 붙일 수 있어요. | [1.1 받기](https://github.com/feyndolph/sobok/releases/download/clock-1.1/Sobok-Clock-1.1.dmg) |
 
 macOS 14 이상에서 열려요. Apple 칩과 인텔 Mac 모두 돼요.
 
